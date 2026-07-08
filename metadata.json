@@ -1,0 +1,6 @@
+{
+  "name": "Electrical Hotspot Analyzer",
+  "description": "ระบบวิเคราะห์จุดร้อนบนอุปกรณ์และระบบไฟฟ้าด้วยปัญญาประดิษฐ์จากภาพถ่ายความร้อนอินฟราเรด (Infrared Thermography) เพื่อประเมินความเสี่ยงและแนวทางแก้ไขที่ปลอดภัย",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
